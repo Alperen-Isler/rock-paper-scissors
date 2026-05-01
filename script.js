@@ -1,3 +1,7 @@
+let computerScore = 0;
+let humanScore = 0;
+
+
 function getComputerChoice (){
     let computerChoice;
     let randomNumber = Math.floor(Math.random() * 3 + 1);
@@ -19,5 +23,3 @@ function getHumanChoice (){
     let humanChoice = prompt("Rock, Paper or Scissors?");
     return humanChoice;
 }
-
-console.log(getHumanChoice());
