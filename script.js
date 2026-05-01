@@ -1,9 +1,3 @@
-let computerScore = 0;
-let humanScore = 0;
-
-const humanSelection = getHumanChoice();
-const computerSelection = getComputerChoice();
-
 function getComputerChoice (){
     let computerChoice;
     let randomNumber = Math.floor(Math.random() * 3 + 1);
@@ -26,9 +20,13 @@ function getHumanChoice (){
     return humanChoice;
 }
 
-function playRound(humanSelection, computerSelection){
+function playGame(){
+    let computerScore = 0;
+    let humanScore = 0;
+
+    function playRound(humanSelection, computerSelection){
     if (humanSelection === computerSelection){
-        alert("it's a draw, computer chose the same.");
+        alert("it's a draw, computer chose the same. Your Score: " + humanScore + " Computer Score: " + computerScore);
     } else if (humanSelection === "rock" && computerSelection === "scissors"){
         humanScore++;
         alert("you won, computer chose scissors. Your Score: " + humanScore + " Computer Score: " + computerScore);
@@ -49,3 +47,11 @@ function playRound(humanSelection, computerSelection){
         alert("you lost, computer chose scissors. Your Score: " + humanScore + " Computer Score: " + computerScore);
     }
 }
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
+    playRound(getHumanChoice(), getComputerChoice());
+}
+
+playGame();
