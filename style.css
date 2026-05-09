@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.player-buttons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.button{
+    padding: 8px;
+    border-radius: 5px;
+    border: solid 1px, black;
+    width: 80px;
+}
+
+button:active {
+    background-color: grey;
+}
+
+.choices{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 20px;
+}
+
+.symbol{
+    font-size: 50px;
+}
+
+#winner-text{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+#score{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 40px;
+}
