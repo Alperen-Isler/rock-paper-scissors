@@ -4,9 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock, Paper, Scissors!</title>
-    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    
+    <h1>Rock-Paper-Scissors!</h1>
+    <div class="choices">
+        <p class="symbol" id="player-choice">🪨</p>
+        <p id="middle-text">VS</p>
+        <p class="symbol" id="computer-choice">✂️</p>
+    </div>
+    <p id="winner-text">You win!</p>
+    <div class="player-buttons">
+        <button class="button" id="rock">Rock</button>
+        <button class ="button" id="paper">Paper</button>
+        <button class="button" id="scissors">Scissors</button>
+    </div>
+    <p id="score">1 - 0</p>
 </body>
 </html>
