@@ -8,10 +8,43 @@ let scoreText = document.querySelector("#score");
 
 let computerScore = 0;
 let humanScore = 0;
+let rounds;
+
+function getRoundsAmount (){
+    rounds = prompt("How many points are needed to win the round?", 5);
+    if (rounds === "" || rounds === null){
+        rounds = 5;
+    }
+}
+
+function announceWinner() {
+    if (humanScore > computerScore){
+        setTimeout(() => {
+        alert("You won the round! Congratulations!");
+        }, 0);
+    }else if (computerScore > humanScore){
+        setTimeout(() => {
+        alert("You lost the round! Try again!");
+        }, 0);
+    } else{
+        setTimeout(() => {
+        alert("Draw! Play again!");
+        }, 0);
+    }
+    roundsPlayed = 0;
+    setTimeout(() => {
+    getRoundsAmount();
+    }, 0);
+    humanScore = 0;
+    computerScore = 0;
+    setTimeout(() => {
+    scoreText.textContent = humanScore + " - " + computerScore;
+    }, 0);
+}
 
 rock.addEventListener("click", function(){
     let computerChoice = getComputerChoice();
-    playerSymbol.textContent = "🪨";
+    playerSymbol.textContent = "🪨"; 
     if (computerChoice === "rock"){
         winnerText.textContent = "Draw!";
         computerSymbol.textContent = "🪨";
@@ -26,6 +59,9 @@ rock.addEventListener("click", function(){
         computerSymbol.textContent = "✌️";
         humanScore++;
         scoreText.textContent = humanScore + " - " + computerScore;
+    }
+    if (humanScore == rounds || computerScore == rounds){
+        announceWinner();
     }
 });
 
@@ -47,6 +83,9 @@ paper.addEventListener("click", function(){
         computerScore++;
         scoreText.textContent = humanScore + " - " + computerScore;
     }
+    if (humanScore == rounds || computerScore == rounds){
+        announceWinner();
+    }
 });
 
 scissors.addEventListener("click", function(){
@@ -67,6 +106,9 @@ scissors.addEventListener("click", function(){
         computerSymbol.textContent = "✌️";
         scoreText.textContent = humanScore + " - " + computerScore;
     }
+    if (humanScore == rounds || computerScore == rounds){
+        announceWinner();
+    }
 });
 
 function getComputerChoice (){
@@ -85,4 +127,6 @@ function getComputerChoice (){
     }
     return computerChoice;
 }
+
+getRoundsAmount();
 
