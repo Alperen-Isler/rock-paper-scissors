@@ -1,12 +1,12 @@
-# Rock Paper Scissors ✊📄✂️
+# Rock Paper Scissors
 
 A simple Rock Paper Scissors game built with HTML, CSS, and JavaScript as part of The Odin Project.
 
-## 🚀 Live Demo - works best on iPhone (not responsive yet)
+## Live Demo - works best on iPhone (not responsive yet)
 
 https://alperen-isler.github.io/rock-paper-scissors/
 
-## 📚 What I Learned
+## What I Learned
 
 Through this project, I practiced:
 
@@ -18,13 +18,13 @@ Through this project, I practiced:
 - Handling user interactions
 - Basic CSS styling
 
-## 🛠️ Technologies Used
+## Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript (Vanilla JS)
+- HTML
+- CSS
+- JavaScript
 
-## 🎮 Features
+## Features
 
 - Buttons for Rock, Paper, and Scissors
 - Random computer choice
@@ -34,6 +34,6 @@ Through this project, I practiced:
 - Final winner announcement
 - Restart game functionality
 
-## ✨ Author
+## Author
 
 Created by Alperen Isler
